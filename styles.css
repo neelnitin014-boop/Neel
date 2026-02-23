@@ -1,0 +1,280 @@
+:root {
+  --gold: #dca13b;
+  --dark: #4d3c34;
+  --body: #786860;
+  --paper: #f8f4ee;
+  --line: #e8d6b0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", system-ui, sans-serif;
+  background: #f0ece4;
+  color: var(--body);
+}
+
+.invitation {
+  width: min(100%, 420px);
+  margin: 0 auto;
+  background: radial-gradient(circle at top, #fbfaf7 10%, #f8f5ef 55%, #f5f1e8 100%);
+  min-height: 100vh;
+  box-shadow: 0 0 0 1px #ebe2d6;
+}
+
+.hero {
+  height: 255px;
+  background:
+    linear-gradient(180deg, rgba(248, 211, 145, 0.55), rgba(250, 244, 232, 0.8)),
+    radial-gradient(circle at 50% 0, #f9d996 0, #f7d495 25%, #fbf5ea 80%);
+  position: relative;
+  overflow: hidden;
+}
+
+.floral {
+  position: absolute;
+  top: 0;
+  width: 165px;
+  height: 120px;
+  background: radial-gradient(circle at 50% 15%, #f38f00 5%, #fdc343 50%, transparent 54%);
+  filter: saturate(1.1);
+  opacity: 0.95;
+}
+
+.floral::before,
+.floral::after {
+  content: "";
+  position: absolute;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ef8100 8%, #f4ac21 45%, transparent 60%);
+}
+
+.floral::before {
+  left: -12px;
+  top: -18px;
+}
+
+.floral::after {
+  right: -10px;
+  top: -20px;
+}
+
+.floral-left {
+  left: -18px;
+}
+
+.floral-right {
+  right: -18px;
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding-top: 42px;
+}
+
+.script {
+  margin: 0;
+  color: #eb7f1e;
+  font-family: "Great Vibes", cursive;
+  font-size: 56px;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.55);
+}
+
+.section {
+  padding: 24px 28px;
+  text-align: center;
+}
+
+.emoji-line {
+  margin: 0;
+  font-size: 32px;
+}
+
+h1 {
+  margin: 16px 0;
+  color: var(--dark);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(42px, 7.3vw, 52px);
+  line-height: 1.06;
+  letter-spacing: 0.2px;
+}
+
+.divider {
+  margin: 16px auto 18px;
+  width: 100%;
+  max-width: 270px;
+  display: flex;
+  align-items: center;
+  color: var(--gold);
+  gap: 14px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.divider span {
+  font-size: 19px;
+  line-height: 1;
+}
+
+.copy {
+  margin: 0 auto 18px;
+  max-width: 315px;
+  font-size: 23px;
+  line-height: 1.45;
+  color: #7f726a;
+}
+
+.heart {
+  margin: 4px 0;
+  font-size: 31px;
+}
+
+h2 {
+  margin: 4px 0;
+  font-family: "Cormorant Garamond", serif;
+  color: var(--gold);
+  font-size: clamp(48px, 9vw, 64px);
+  letter-spacing: 4px;
+  font-weight: 500;
+}
+
+.italic {
+  margin-top: 14px;
+  font-style: italic;
+  font-size: 43px;
+  line-height: 1.38;
+}
+
+.wide {
+  padding: 0 25px;
+  margin-top: 10px;
+  margin-bottom: 16px;
+}
+
+.cards {
+  display: grid;
+  gap: 26px;
+  padding-top: 8px;
+}
+
+.card {
+  background: #ffffffd9;
+  border: 1px solid #ebdfd0;
+  border-radius: 16px;
+  padding: 24px 18px;
+  box-shadow: 0 3px 0 #f6f0e8;
+}
+
+.icon {
+  margin: 0;
+  font-size: 44px;
+}
+
+h3 {
+  margin: 10px 0 7px;
+  color: var(--dark);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 44px;
+  font-weight: 500;
+}
+
+.time {
+  margin: 0;
+  color: var(--gold);
+  font-size: 43px;
+  font-weight: 700;
+}
+
+.venue {
+  margin: 0;
+  font-size: 42px;
+  line-height: 1.38;
+  color: #64554d;
+}
+
+.closing .copy {
+  margin-bottom: 24px;
+}
+
+.strong {
+  font-weight: 700;
+  color: #3f312b;
+}
+
+.footer {
+  padding-top: 4px;
+  padding-bottom: 36px;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 43px;
+}
+
+.footer h4 {
+  margin: 14px 0 0;
+  color: #45342d;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 52px;
+  font-weight: 500;
+}
+
+@media (max-width: 430px) {
+  .script {
+    font-size: 46px;
+  }
+
+  .section {
+    padding: 22px 20px;
+  }
+
+  h1 {
+    font-size: clamp(30px, 12vw, 56px);
+  }
+
+  .copy {
+    font-size: clamp(18px, 6.8vw, 24px);
+  }
+
+  h2 {
+    font-size: clamp(44px, 13vw, 64px);
+  }
+
+  .italic {
+    font-size: clamp(18px, 7vw, 25px);
+  }
+
+  h3 {
+    font-size: clamp(31px, 9vw, 42px);
+  }
+
+  .time {
+    font-size: clamp(29px, 8.6vw, 42px);
+  }
+
+  .venue {
+    font-size: clamp(20px, 7vw, 40px);
+  }
+
+  .footer p {
+    font-size: clamp(22px, 8vw, 42px);
+  }
+
+  .footer h4 {
+    font-size: clamp(35px, 9.2vw, 50px);
+  }
+}
